@@ -1,0 +1,59 @@
+[
+  {
+    "version": "1.5.0",
+    "date": "2026-12-22",
+    "changes": [
+      "Bloatware Removal: take Copilot off, keep, restrict or uninstall Microsoft's apps, and pause their background tasks while you play.",
+      "Violet's own app switcher on Alt+Tab, on a sheet of glass.",
+      "The menu bar stays: a maximized app can no longer be taken for a full-screen one.",
+      "Windows' own notification banners stay hidden while Violet shows its own, and nothing under a banner can be clicked through it.",
+      "The keyboard drawing has the right shapes and lights up as you press keys.",
+      "Game Mode shows what it did in numbers and says plainly what holds the PC back.",
+      "Settings are more compact."
+    ]
+  },
+  {
+    "version": "1.4.2",
+    "date": "2026-12-22",
+    "changes": [
+      "The menu bar no longer goes away by itself, and the dock no longer stays stuck.",
+      "The dock's glass follows what is behind it when you switch tabs or scroll.",
+      "Notifications from your apps arrive as glass banners.",
+      "The mini player opens with the video already moving.",
+      "ObsidianSense shows what Windows really granted the top priority app."
+    ]
+  },
+  {
+    "version": "1.4.1",
+    "changes": [
+      "The menu bar takes the colour of the app below it.",
+      "The dock is there the moment the pointer touches the bottom edge.",
+      "Search is one sheet of glass.",
+      "The mini player's card is the picture itself."
+    ]
+  },
+  {
+    "version": "1.4.0",
+    "changes": [
+      "Mini player for YouTube.",
+      "Idle screens: clock, aurora, drift, photos, now playing, your own words.",
+      "26 pointer trails, motion blur, followers and click effects.",
+      "The Island shows volume, brightness, charger, headphones, downloads and more."
+    ]
+  },
+  {
+    "version": "1.3.0",
+    "changes": [
+      "A keyboard where any key opens an app, file or website.",
+      "Your own pointers: pictures, GIFs, .cur and .ani files, whole packs."
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "changes": [
+      "The Windows key brings up the dock; apps use the whole screen.",
+      "A lock screen with your own passcode.",
+      "Settings for Windows and VioletOS in one place."
+    ]
+  }
+]

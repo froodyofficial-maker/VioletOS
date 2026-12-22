@@ -1,0 +1,186 @@
+{
+  "note": "Site names: the Island, Search, Files. Texts are in copy.md; this is the same list as data.",
+  "features": [
+    {
+      "id": "bar",
+      "title": "The menu bar and the Island",
+      "summary": "A slim bar that takes the colour of the app below it, with a small pill in the middle for your music, timers and brief notices.",
+      "images": [
+        "dynamic-island.jpg",
+        "settings-island.jpg"
+      ]
+    },
+    {
+      "id": "dock",
+      "title": "The dock",
+      "summary": "Your apps in a row of glass that magnifies under the pointer and comes in with the Windows key or at the bottom edge of the screen.",
+      "images": [
+        "desktop.jpg"
+      ]
+    },
+    {
+      "id": "search",
+      "title": "Search",
+      "summary": "Alt+Space, or just start typing on the desktop: apps, files, sums, settings and commands.",
+      "images": [
+        "spotlight.jpg"
+      ]
+    },
+    {
+      "id": "notifications",
+      "title": "Notifications",
+      "summary": "What your apps tell you arrives as glass banners at the top right, with the app's own icon.",
+      "images": [
+        "notifications.jpg"
+      ]
+    },
+    {
+      "id": "mini-player",
+      "title": "Mini player",
+      "summary": "Leave a YouTube video and it follows you in a small card with the picture and the controls.",
+      "images": [
+        "mini-player.jpg"
+      ]
+    },
+    {
+      "id": "lock-idle",
+      "title": "Lock screen and idle screen",
+      "summary": "A lock screen with your own passcode, and an idle screen for when you step away.",
+      "images": [
+        "lock.jpg",
+        "idle.jpg",
+        "settings-idle.jpg"
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings, for VioletOS and for Windows",
+      "summary": "One Settings app for both, with a list of changes you can undo.",
+      "images": [
+        "settings-windows.jpg",
+        "settings-appearance.jpg",
+        "settings-privacy.jpg"
+      ]
+    },
+    {
+      "id": "sense",
+      "title": "ObsidianSense",
+      "summary": "Four power modes, a Game Mode that quiets background apps, and one app that goes first in line. It shows what Windows really granted.",
+      "images": [
+        "sense.jpg"
+      ],
+      "obsidianLook": true
+    },
+    {
+      "id": "widgetos",
+      "title": "WidgetOS",
+      "summary": "Design your own desktop widgets on a canvas with live values.",
+      "images": [
+        "widgetos.jpg"
+      ]
+    },
+    {
+      "id": "pointers",
+      "title": "Pointers and trails",
+      "summary": "Your own pointers, 26 trails, click effects.",
+      "images": [
+        "settings-cursor.jpg"
+      ]
+    },
+    {
+      "id": "keyboard",
+      "title": "A keyboard where any key opens anything",
+      "summary": "Give any key a job, including the ones you never use.",
+      "images": [
+        "settings-keyboard.jpg",
+        "settings-shortcuts.jpg"
+      ]
+    },
+    {
+      "id": "apps",
+      "title": "Its own apps",
+      "summary": "Files with a quick preview, and fifteen small apps that each do one thing more than the one they stand in for.",
+      "images": [
+        "finder.jpg"
+      ],
+      "apps": [
+        {
+          "name": "Text",
+          "extra": "End a line with = and the answer appears beside it."
+        },
+        {
+          "name": "Calculator",
+          "extra": "A sheet where every line is live."
+        },
+        {
+          "name": "Clock",
+          "extra": "Timers and alarms that stay in the Island."
+        },
+        {
+          "name": "Calendar",
+          "extra": "Type an event the way you would say it."
+        },
+        {
+          "name": "Weather",
+          "extra": "The best hours of the day to go out."
+        },
+        {
+          "name": "Stickies",
+          "extra": "Pin a note to the desktop."
+        },
+        {
+          "name": "Photos",
+          "extra": "Pulls the colours out of a picture."
+        },
+        {
+          "name": "Paint",
+          "extra": "Mirror your strokes up to 16 ways."
+        },
+        {
+          "name": "Snip",
+          "extra": "A clean backdrop for screenshots, and blur for what is private."
+        },
+        {
+          "name": "Player",
+          "extra": "A live visualiser and A-B loop."
+        },
+        {
+          "name": "Recorder",
+          "extra": "Plays a recording without the silences."
+        },
+        {
+          "name": "Camera",
+          "extra": "A photo booth with live filters."
+        },
+        {
+          "name": "Activity",
+          "extra": "Says what a process is before you end it."
+        },
+        {
+          "name": "Terminal",
+          "extra": "Keeps the commands you reuse."
+        },
+        {
+          "name": "Characters",
+          "extra": "Find a symbol by what it means."
+        }
+      ]
+    },
+    {
+      "id": "bloat",
+      "title": "Bloatware Removal",
+      "summary": "Take Copilot off the PC, keep, restrict or uninstall Microsoft's apps, and pause their background tasks while you play. Everything can be put back.",
+      "images": [
+        "bloatware-removal.jpg"
+      ]
+    },
+    {
+      "id": "switcher",
+      "title": "App switcher",
+      "summary": "Alt+Tab shows your open windows as large icons on one sheet of glass. Let go to switch; Q closes the chosen one.",
+      "images": [
+        "app-switcher.jpg"
+      ]
+    }
+  ]
+}

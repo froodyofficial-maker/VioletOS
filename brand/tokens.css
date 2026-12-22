@@ -1,0 +1,31 @@
+/* VioletOS brand tokens: the same values the app uses (hue 268). */
+:root {
+  --hue: 268;
+  --accent: hsl(268 62% 54%);        /* the violet: buttons, links, focus */
+  --accent-2: hsl(276 85% 74%);      /* lighter violet: gradients, hovers */
+  --lav: hsl(268 80% 82%);           /* lavender: small labels on dark */
+  --vein: hsl(268 92% 70%);          /* the glow inside the obsidian cube */
+  --base-0: hsl(268 10% 8%);         /* page background (near-black with a violet cast) */
+  --base-1: hsl(268 9% 10.5%);       /* raised surfaces */
+  --ink: rgb(244 242 250);           /* text on dark */
+  --ink-2: rgb(244 242 250 / 0.72);
+  --ink-3: rgb(244 242 250 / 0.5);
+  --ok: #30d18c;
+  --warn: #ffb547;
+  --danger: #ff4d6a;
+
+  /* Glass, as the app draws it: a blurred backdrop, a faint white tint, a lit top edge. */
+  --glass-fill: linear-gradient(rgb(255 255 255 / 0.13), rgb(255 255 255 / 0.04) 46%), hsl(268 34% 12% / 0.56);
+  --glass-rim: inset 0 0 0 0.5px rgb(255 255 255 / 0.2), inset 0 1px 0.5px -0.5px rgb(255 255 255 / 0.65);
+  --glass-blur: blur(26px) saturate(1.8);
+  --shadow-float: 0 14px 34px -12px rgb(6 2 20 / 0.6), 0 3px 10px -4px rgb(6 2 20 / 0.4);
+
+  --radius-card: 20px;
+  --radius-panel: 28px;
+  --radius-control: 10px;
+
+  --font-text: 'Inter Variable', 'Inter', system-ui, sans-serif;       /* body */
+  --font-display: 'Inter Variable', 'Inter', system-ui, sans-serif;    /* headlines: weight 600, tracking -0.025em */
+  --font-mono: 'Geist Mono Variable', ui-monospace, Consolas, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

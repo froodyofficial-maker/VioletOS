@@ -1,0 +1,13 @@
+[
+  { "q": "Is VioletOS an operating system?", "a": "No. It is a desktop that runs on top of Windows 10 or 11. Windows stays installed and keeps doing everything underneath; VioletOS takes the place of the taskbar, the Start menu and the desktop." },
+  { "q": "Will my apps and games still work?", "a": "Yes. Nothing about them changes. When a game takes the whole screen, VioletOS pauses its animations and stays out of the way." },
+  { "q": "How do I get the normal Windows desktop back?", "a": "Press Ctrl+Alt+Shift+E at any time, or choose Restore Windows Explorer in the Start menu's Violet Shell folder. Uninstalling also brings it back." },
+  { "q": "Why does Windows warn me when I open the installer?", "a": "The installer is not yet signed with a publisher certificate, so Windows SmartScreen does not know it. Click More info, then Run anyway. You can compare the file's SHA-256 with the one shown next to the download button first." },
+  { "q": "Does it need administrator rights?", "a": "No. It installs for your account only." },
+  { "q": "Does it collect data?", "a": "No. There is no account and no telemetry. It goes online only for things you use: the weather forecast, the mini player's video, and Microsoft's WebView2 runtime during installation if your PC lacks it." },
+  { "q": "Does it make my PC faster?", "a": "It does not make hardware stronger. Game Mode quiets background apps and lets one app go first in line for the processor, which helps when other programs are competing with it. How much power a laptop may use is decided by its own firmware." },
+  { "q": "Which Windows versions does it run on?", "a": "Windows 10 and Windows 11, 64-bit." },
+  { "q": "How do I update?", "a": "Download the new installer and run it over the old version, even while VioletOS is running. Your settings, widgets and notes are kept." },
+  { "q": "What is missing?", "a": "The icons of background apps that normally sit next to the Windows clock are not shown while the taskbar is hidden; open those apps from Search. It is a young project and has been tried on few machines so far." },
+  { "q": "How much does it cost?", "a": "It is free." }
+]
