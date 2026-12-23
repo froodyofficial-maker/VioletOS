@@ -6,9 +6,9 @@
   "sizeBytes": 8687562,
   "size": "8.3 MB",
   "sha256": "c62633919513a33e20b8ddcfa162152479ca6d165cf38a183e9ee4e2d88735a4",
-  "url": "https://github.com/froodyofficial-maker/VioletOS/releases/download/v1.5.0/Violet-Shell-Setup-1.5.0.exe",
+  "url": "https://github.com/froodyofficial-maker/VioletOS/raw/main/download/Violet-Shell-Setup-1.5.0.exe",
   "requires": "Windows 10 or Windows 11, 64-bit",
   "signed": false,
   "price": "free",
-  "note": "The download button and everything that names the version read this file. The url works once the release v1.5.0 exists (github/PUBLISH.md); until then the installer is in download/."
+  "note": "The download button and everything that names the version read this file. The url points at the installer in download/. Once the release v1.5.0 exists it can be changed to https://github.com/froodyofficial-maker/VioletOS/releases/download/v1.5.0/Violet-Shell-Setup-1.5.0.exe (github/PUBLISH.md)."
 }

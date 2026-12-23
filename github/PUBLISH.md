@@ -19,17 +19,18 @@ You need a GitHub account. Everything here is free for a public repository.
 
 ## 3. Point the site at it
 
-`content/version.json` already names that address in `url`. That one file is all the
-download button reads. When the release exists, change the download link in the
-repository's `README.md` to `../../releases/latest` and delete `download/` from the
+`content/version.json` points at the installer in `download/` for now. When the release exists,
+put the address above in its `url` (that one file is all the download button reads), change
+the download link in the repository's `README.md` to `../../releases/latest` and delete `download/` from the
 repository: the release is then the one place the installer lives.
 
 ## 4. Turn on the site
 
-1. Put `github/pages.yml` at `.github/workflows/pages.yml` (adapt its build lines if the
-   site builds differently).
+1. The workflow is already in place: `.github/workflows/pages.yml`.
 2. Repository **Settings → Pages → Source: GitHub Actions**.
-3. Push. A minute later the site is at `https://froodyofficial-maker.github.io/VioletOS/`.
+3. **Actions → Deploy site → Run workflow**. A minute or two later the site is at
+   `https://froodyofficial-maker.github.io/VioletOS/`. After that every push to `main`
+   updates it.
    A domain of your own can be set on the same Settings page.
 
 ## For every new version

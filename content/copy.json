@@ -1,0 +1,256 @@
+{
+  "note": "The words of the site that are not in features.json, faq.json, changelog.json or version.json. Taken from copy.md. In any string: **bold**, `code`, [link text](path/), {version}, {file} and {size} (filled from version.json).",
+  "meta": {
+    "title": "VioletOS: your Windows desktop, in violet glass",
+    "description": "VioletOS gives Windows 10 and 11 a new desktop: a menu bar, a dock, search, notifications and a lock screen, all in dark glass. Your apps and games run as before. Free download."
+  },
+  "hero": {
+    "headline": "Your Windows desktop, in violet glass.",
+    "lead": "VioletOS gives Windows 10 and 11 a new desktop: a menu bar, a dock, search, notifications and a lock screen, all in dark glass. Your apps and games run as before.",
+    "button": "Download for Windows",
+    "facts": "Free. Windows 10 and Windows 11, 64-bit. No account.",
+    "unsigned": "The installer is not signed yet, so Windows asks once before it runs.",
+    "unsignedLink": "What you will see",
+    "installsAs": "installs as Violet Shell",
+    "imageAlt": "The VioletOS desktop with a menu bar at the top, glass widgets and a dock at the bottom",
+    "more": "Learn more"
+  },
+  "phone": {
+    "title": "Download on your PC",
+    "text": "VioletOS installs on Windows 10 and 11. Send yourself the link and open it on your PC.",
+    "email": "Email me the link",
+    "copy": "Copy link",
+    "anyway": "Download the installer anyway",
+    "mailSubject": "VioletOS: download on your PC"
+  },
+  "what": {
+    "title": "What it is",
+    "items": [
+      {
+        "title": "A desktop, not a theme.",
+        "text": "A menu bar at the top, a dock at the bottom, search in the middle. The Windows taskbar and Start menu step aside while VioletOS runs."
+      },
+      {
+        "title": "Everything you have keeps working.",
+        "text": "It runs on top of Windows. Every app, game, driver and file is exactly where it was."
+      },
+      {
+        "title": "One shortcut back.",
+        "text": "Ctrl+Alt+Shift+E brings the normal Windows desktop back at any moment. Uninstalling leaves nothing changed."
+      }
+    ]
+  },
+  "featuresTitle": "Features",
+  "yours": {
+    "title": "Yours to change",
+    "body": [
+      "The accent colour, how clear or frosted the glass is, the wallpaper (two come with it), the size and behaviour of the dock, every shortcut, the icon of any app.",
+      "All settings are plain files you can read and back up."
+    ],
+    "images": [
+      {
+        "file": "settings-appearance.jpg",
+        "alt": "Settings page for accent colour, glass and wallpaper",
+        "crop": [
+          452,
+          152,
+          1068,
+          640
+        ],
+        "name": "appearance-detail",
+        "max": 760
+      },
+      {
+        "file": "icons.jpg",
+        "alt": "Settings page for choosing custom app icons"
+      }
+    ]
+  },
+  "light": {
+    "title": "Light on the machine",
+    "items": [
+      {
+        "title": "Written in Rust",
+        "text": "It draws with the WebView2 that Windows already has. It is not built on Electron and does not ship its own browser."
+      },
+      {
+        "title": "About {size}",
+        "text": "That is the whole installer."
+      },
+      {
+        "title": "Out of the way",
+        "text": "When a game or a film takes the whole screen, VioletOS pauses its animations and steps aside."
+      },
+      {
+        "title": "Memory, shown live",
+        "text": "Settings → Performance shows how much memory VioletOS is using on your machine."
+      }
+    ]
+  },
+  "safe": {
+    "title": "Safe to try",
+    "shortcut": "Ctrl+Alt+Shift+E",
+    "lead": {
+      "title": "Back to the normal desktop at any time.",
+      "text": "Press the shortcut, or choose Start menu → Violet Shell → Restore Windows Explorer."
+    },
+    "items": [
+      {
+        "title": "Installs for your account only.",
+        "text": "No administrator prompt. It goes into your own programs folder and adds one entry to start with Windows."
+      },
+      {
+        "title": "Uninstalling",
+        "text": "brings back the taskbar and the Windows desktop and removes VioletOS. Your VioletOS settings are kept in case you return; delete the `VioletShell` folder in `%APPDATA%` to remove them too."
+      },
+      {
+        "title": "A watchdog",
+        "text": "restores the Windows desktop by itself if VioletOS ever stops."
+      },
+      {
+        "title": "A young project.",
+        "text": "Try it on a machine where a surprise would not hurt, and report what goes wrong."
+      }
+    ]
+  },
+  "faqTitle": "Questions",
+  "download": {
+    "title": "Windows underneath. Violet on top.",
+    "requires": "Needs Windows 10 (a current version) or Windows 11; 64-bit (x64). About 20 MB of disk space."
+  },
+  "install": {
+    "title": "Install help",
+    "description": "How to install VioletOS on Windows 10 and 11: what Windows SmartScreen shows, how to check the file, updating and uninstalling.",
+    "lead": "Three steps, and what Windows will show you on the way.",
+    "steps": [
+      {
+        "title": "Download",
+        "text": "Download `{file}`. Your browser may ask whether to keep the file."
+      },
+      {
+        "title": "Open it",
+        "text": "Because the installer is not yet signed with a publisher certificate, Windows SmartScreen shows a blue window: **\"Windows protected your PC\"**. Click **More info**, then **Run anyway**."
+      },
+      {
+        "title": "That is all",
+        "text": "There are no pages to click through. VioletOS installs for your account, fetches Microsoft's WebView2 runtime if your PC does not have it, and starts."
+      }
+    ],
+    "smartscreen": {
+      "caption": "What the blue window looks like, as a drawing. First **More info**, then **Run anyway**.",
+      "heading": "Windows protected your PC",
+      "text": "Microsoft Defender SmartScreen prevented an unrecognized app from starting. Running this app might put your PC at risk.",
+      "more": "More info",
+      "app": "App:",
+      "publisher": "Publisher:",
+      "unknown": "Unknown publisher",
+      "run": "Run anyway",
+      "dont": "Don't run"
+    },
+    "sections": [
+      {
+        "id": "check",
+        "title": "Checking the file",
+        "body": [
+          "The SHA-256 of the installer is shown next to the download button, and here. In PowerShell, run this and compare:"
+        ],
+        "command": "Get-FileHash .\\{file}",
+        "hash": true
+      },
+      {
+        "id": "update",
+        "title": "Updating",
+        "body": [
+          "Run the new installer over the old version, even while VioletOS is running. Settings, widgets, notes and icons are kept."
+        ]
+      },
+      {
+        "id": "uninstall",
+        "title": "Uninstalling",
+        "body": [
+          "Windows Settings → Apps → Installed apps → Violet Shell → Uninstall.",
+          "Uninstalling brings back the taskbar and the Windows desktop and removes VioletOS. Your VioletOS settings are kept in case you return; delete the `VioletShell` folder in `%APPDATA%` to remove them too."
+        ]
+      },
+      {
+        "id": "back",
+        "title": "Back to the normal desktop",
+        "body": [
+          "Ctrl+Alt+Shift+E, or Start menu → Violet Shell → Restore Windows Explorer. A watchdog restores the Windows desktop by itself if VioletOS ever stops."
+        ]
+      },
+      {
+        "id": "needs",
+        "title": "Needs",
+        "body": [
+          "Windows 10 (a current version) or Windows 11; 64-bit (x64). About 20 MB of disk space."
+        ]
+      }
+    ]
+  },
+  "changelog": {
+    "title": "Changelog",
+    "description": "What changed in each version of VioletOS.",
+    "lead": "What changed in each version.",
+    "latest": "Latest"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "description": "What the VioletOS website and app do with your data: no analytics, no cookies, no account, no telemetry.",
+    "lead": "Short and exact.",
+    "sections": [
+      {
+        "title": "The website",
+        "body": [
+          "The website has no analytics, no cookies and no third-party scripts. Downloads are served by GitHub, which sees your IP address as any web server does."
+        ]
+      },
+      {
+        "title": "The app",
+        "body": [
+          "The app has no account, no telemetry and no advertising. It contacts the internet only for these, and only when you use them:"
+        ],
+        "list": [
+          "**Weather**: the place you choose is sent to Open-Meteo to get the forecast.",
+          "**Mini player**: the video is played from YouTube, and if the browser's address cannot be read, the video's title is searched on YouTube once.",
+          "**Installing**: if your PC lacks Microsoft's WebView2 runtime, the installer downloads it from Microsoft.",
+          "**Web search** from Search opens your own browser with your search engine."
+        ],
+        "after": [
+          "Your settings, notes and widgets stay in files on your PC. Notifications are read from Windows to show them and are not stored or sent anywhere."
+        ]
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page does not exist. The desktop is still where it was.",
+    "home": "Back to VioletOS"
+  },
+  "nav": {
+    "overview": "Overview",
+    "features": "Features",
+    "yours": "Yours to change",
+    "safe": "Safe to try",
+    "questions": "Questions",
+    "install": "Install help",
+    "changelog": "Changelog",
+    "privacy": "Privacy",
+    "github": "GitHub",
+    "download": "Download",
+    "issues": "Report a problem",
+    "releases": "All releases"
+  },
+  "footer": {
+    "legal": "VioletOS is an independent project. It is not affiliated with, endorsed by or sponsored by Microsoft or Apple. Windows is a trademark of the Microsoft group of companies. YouTube is a trademark of Google LLC."
+  },
+  "learnMore": "Learn more",
+  "allApps": "See all {count} apps",
+  "demo": {
+    "island": "Drawn for this page. Click the pill to open and close it.",
+    "dock": "Drawn for this page. Run the pointer along it.",
+    "link": "See the real screenshot",
+    "pause": "Pause motion",
+    "play": "Play motion"
+  }
+}

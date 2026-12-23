@@ -1,107 +1,275 @@
 {
-  "note": "Site names: the Island, Search, Files. Texts are in copy.md; this is the same list as data.",
+  "note": "The features of the home page, in the order they appear. Site names: the Island, Search, Files. 'summary' is the one line shown under the title; 'body' is the longer text from copy.md, shown under 'Learn more' (one string per paragraph; **bold**, `code` and [links](path/) are understood). 'size' is full (a tile across the page) or half (two side by side). The first image is shown; the others open with it in the picture viewer. An image has its file in screenshots/, its alt text, and optionally 'crop': [left, top, width, height] in pixels of the original and 'max': the widest it is shown, in pixels. 'demo' (island or dock) shows a live piece in place of the first image; the images stay a click away.",
   "features": [
     {
       "id": "bar",
       "title": "The menu bar and the Island",
       "summary": "A slim bar that takes the colour of the app below it, with a small pill in the middle for your music, timers and brief notices.",
+      "body": [
+        "A slim bar at the top with the app's name, the clock, Wi-Fi, sound and battery. Under an app it takes the colour of that app's title bar, so it reads as part of the window.",
+        "In its middle sits the Island: a small black pill that shows the song with its cover, running timers and alarms, and speaks up briefly when something changes: the volume, the charger, headphones, Caps Lock, a finished download, an app using the microphone."
+      ],
       "images": [
-        "dynamic-island.jpg",
-        "settings-island.jpg"
-      ]
+        {
+          "file": "dynamic-island.jpg",
+          "alt": "The Island in the menu bar showing a song with its cover",
+          "max": 760
+        },
+        {
+          "file": "settings-island.jpg",
+          "alt": "Settings page for what the Island shows"
+        }
+      ],
+      "size": "full",
+      "demo": "island"
     },
     {
       "id": "dock",
       "title": "The dock",
       "summary": "Your apps in a row of glass that magnifies under the pointer and comes in with the Windows key or at the bottom edge of the screen.",
+      "body": [
+        "Your apps in a row of glass that magnifies under the pointer. With an app open it stays out of the way: tap the Windows key or touch the bottom edge of the screen and it is there.",
+        "Its glass shows what is really behind it. Apps keep their own icons; drag to reorder, drop one off to remove it, or give any app an icon of your own."
+      ],
       "images": [
-        "desktop.jpg"
-      ]
+        {
+          "file": "desktop.jpg",
+          "crop": [
+            600,
+            1240,
+            1680,
+            560
+          ],
+          "name": "dock",
+          "alt": "The dock: a row of app icons on glass at the bottom of the desktop"
+        }
+      ],
+      "size": "full",
+      "demo": "dock"
     },
     {
       "id": "search",
       "title": "Search",
       "summary": "Alt+Space, or just start typing on the desktop: apps, files, sums, settings and commands.",
+      "body": [
+        "Alt+Space, or simply start typing on the desktop. Apps, files, sums, unit conversions, settings and commands on one sheet of frosted glass."
+      ],
       "images": [
-        "spotlight.jpg"
-      ]
+        {
+          "file": "spotlight.jpg",
+          "alt": "Search open on a sheet of frosted glass, showing apps and files"
+        }
+      ],
+      "size": "full"
     },
     {
       "id": "notifications",
       "title": "Notifications",
       "summary": "What your apps tell you arrives as glass banners at the top right, with the app's own icon.",
+      "body": [
+        "Messages, mail and reminders from your apps arrive as glass banners at the top right, with the app's own icon. Click one to open its app, swipe it away, or let it go by itself. Everything is still in Windows' notification centre."
+      ],
       "images": [
-        "notifications.jpg"
-      ]
+        {
+          "file": "notifications.jpg",
+          "alt": "Three glass notification banners at the top right of the screen",
+          "max": 380
+        }
+      ],
+      "size": "half"
     },
     {
       "id": "mini-player",
       "title": "Mini player",
       "summary": "Leave a YouTube video and it follows you in a small card with the picture and the controls.",
+      "body": [
+        "Leave a YouTube video and it follows you: a small card in the corner with the picture and the controls. Back on the tab, it is gone. Works with Chrome, Edge, Firefox, Brave, Opera and Vivaldi."
+      ],
       "images": [
-        "mini-player.jpg"
-      ]
+        {
+          "file": "mini-player.jpg",
+          "alt": "A small glass card playing a video with its controls"
+        }
+      ],
+      "size": "half"
+    },
+    {
+      "id": "switcher",
+      "title": "App switcher",
+      "summary": "Alt+Tab shows your open windows as large icons on one sheet of glass. Let go to switch; Q closes the chosen one.",
+      "body": [
+        "Alt+Tab shows your open windows as large icons on one sheet of glass. Let go to switch."
+      ],
+      "images": [
+        {
+          "file": "app-switcher.jpg",
+          "alt": "Open windows as large icons on a sheet of glass"
+        }
+      ],
+      "size": "half"
     },
     {
       "id": "lock-idle",
       "title": "Lock screen and idle screen",
       "summary": "A lock screen with your own passcode, and an idle screen for when you step away.",
+      "body": [
+        "A lock screen with a passcode of your own. And when you step away, an idle screen: a large clock, slow aurora, your photos, the song that is playing, or words you choose."
+      ],
       "images": [
-        "lock.jpg",
-        "idle.jpg",
-        "settings-idle.jpg"
-      ]
+        {
+          "file": "lock.jpg",
+          "alt": "The lock screen with a large clock and a passcode field"
+        },
+        {
+          "file": "idle.jpg",
+          "alt": "The idle screen showing a large clock"
+        },
+        {
+          "file": "settings-idle.jpg",
+          "alt": "Settings page for the idle screen styles"
+        }
+      ],
+      "size": "half"
     },
     {
       "id": "settings",
       "title": "Settings, for VioletOS and for Windows",
       "summary": "One Settings app for both, with a list of changes you can undo.",
+      "body": [
+        "One Settings app for both: display, sound, network, Bluetooth, accounts, privacy and updates next to VioletOS's own options. Changes are listed, and can be undone."
+      ],
       "images": [
-        "settings-windows.jpg",
-        "settings-appearance.jpg",
-        "settings-privacy.jpg"
-      ]
+        {
+          "file": "settings-windows.jpg",
+          "alt": "Settings page showing Windows system settings"
+        },
+        {
+          "file": "settings-appearance.jpg",
+          "alt": "Settings page for accent colour, glass and wallpaper"
+        },
+        {
+          "file": "settings-privacy.jpg",
+          "alt": "Settings page showing privacy options"
+        }
+      ],
+      "size": "full"
     },
     {
       "id": "sense",
       "title": "ObsidianSense",
       "summary": "Four power modes, a Game Mode that quiets background apps, and one app that goes first in line. It shows what Windows really granted.",
-      "images": [
-        "sense.jpg"
+      "body": [
+        "Four power modes, from Minimal (cool, quiet, long battery) to Nitro (everything Windows will give). Game Mode quiets background apps while you play, and one app of your choice goes first in line for the processor.",
+        "It tells you what Windows really granted. It decides who goes first; it does not make the hardware stronger, and it says so."
       ],
-      "obsidianLook": true
+      "images": [
+        {
+          "file": "sense.jpg",
+          "alt": "ObsidianSense with four power modes and system readings",
+          "max": 900
+        }
+      ],
+      "obsidianLook": true,
+      "size": "full"
+    },
+    {
+      "id": "bloat",
+      "title": "Bloatware Removal",
+      "summary": "Take Copilot off the PC, keep, restrict or uninstall Microsoft's apps, and pause their background tasks while you play. Everything can be put back.",
+      "body": [
+        "Take Copilot off your PC with one button. For Microsoft's other apps (Teams, OneDrive, Widgets, the new Outlook and more) choose for each one: keep it, hold it back so it cannot run behind your back, or uninstall it.",
+        "While you play, their background tasks are paused. Everything can be put back."
+      ],
+      "images": [
+        {
+          "file": "bloatware-removal.jpg",
+          "alt": "Settings page listing Microsoft apps, each with Keep, Restrict and Uninstall",
+          "crop": [
+            452,
+            148,
+            1068,
+            650
+          ],
+          "name": "bloat-detail"
+        }
+      ],
+      "size": "half"
     },
     {
       "id": "widgetos",
       "title": "WidgetOS",
       "summary": "Design your own desktop widgets on a canvas with live values.",
+      "body": [
+        "Design your own desktop widgets on a canvas: text, shapes, pictures and live values such as the time, the weather, the battery or the song. Place them anywhere on the desktop."
+      ],
       "images": [
-        "widgetos.jpg"
-      ]
+        {
+          "file": "widgetos.jpg",
+          "alt": "The WidgetOS editor with a widget being designed on a canvas"
+        }
+      ],
+      "size": "half"
     },
     {
       "id": "pointers",
       "title": "Pointers and trails",
       "summary": "Your own pointers, 26 trails, click effects.",
+      "body": [
+        "Use your own pointers: pictures, GIFs, .cur and .ani files or whole packs. Add a trail (26 to choose from, including comet, sparks, sakura and Pride flags), click effects, and a pointer that grows when you shake the mouse to find it."
+      ],
       "images": [
-        "settings-cursor.jpg"
-      ]
+        {
+          "file": "settings-cursor.jpg",
+          "alt": "Settings page for custom pointers and trails",
+          "crop": [
+            452,
+            114,
+            1068,
+            542
+          ],
+          "name": "pointers-detail"
+        }
+      ],
+      "size": "half"
     },
     {
       "id": "keyboard",
       "title": "A keyboard where any key opens anything",
       "summary": "Give any key a job, including the ones you never use.",
+      "body": [
+        "Give any key a job: open an app, a file or a website, control music, type a text. That includes keys you never use, like a Copilot key or a laptop maker's own button."
+      ],
       "images": [
-        "settings-keyboard.jpg",
-        "settings-shortcuts.jpg"
-      ]
+        {
+          "file": "settings-keyboard.jpg",
+          "alt": "Settings page with a keyboard where each key can be given a job",
+          "crop": [
+            452,
+            140,
+            1068,
+            540
+          ],
+          "name": "keyboard-detail"
+        },
+        {
+          "file": "settings-shortcuts.jpg",
+          "alt": "Settings page listing global shortcuts"
+        }
+      ],
+      "size": "half"
     },
     {
       "id": "apps",
       "title": "Its own apps",
       "summary": "Files with a quick preview, and fifteen small apps that each do one thing more than the one they stand in for.",
+      "body": [
+        "Files with a quick preview on the space bar, and small apps that each do one thing more than the one they stand in for."
+      ],
       "images": [
-        "finder.jpg"
+        {
+          "file": "finder.jpg",
+          "alt": "The Files app showing folders and a preview"
+        }
       ],
       "apps": [
         {
@@ -110,7 +278,7 @@
         },
         {
           "name": "Calculator",
-          "extra": "A sheet where every line is live."
+          "extra": "A sheet where every line is live. Name values and reuse them."
         },
         {
           "name": "Clock",
@@ -118,11 +286,11 @@
         },
         {
           "name": "Calendar",
-          "extra": "Type an event the way you would say it."
+          "extra": "Type \"Dinner with Sam Friday 7pm\" and it becomes an event."
         },
         {
           "name": "Weather",
-          "extra": "The best hours of the day to go out."
+          "extra": "The best hours of the day to go out. No ads, no news."
         },
         {
           "name": "Stickies",
@@ -134,11 +302,11 @@
         },
         {
           "name": "Paint",
-          "extra": "Mirror your strokes up to 16 ways."
+          "extra": "Mirror your strokes up to 16 ways. Layers included."
         },
         {
           "name": "Snip",
-          "extra": "A clean backdrop for screenshots, and blur for what is private."
+          "extra": "Puts a screenshot on a clean backdrop and blurs what is private."
         },
         {
           "name": "Player",
@@ -164,23 +332,8 @@
           "name": "Characters",
           "extra": "Find a symbol by what it means."
         }
-      ]
-    },
-    {
-      "id": "bloat",
-      "title": "Bloatware Removal",
-      "summary": "Take Copilot off the PC, keep, restrict or uninstall Microsoft's apps, and pause their background tasks while you play. Everything can be put back.",
-      "images": [
-        "bloatware-removal.jpg"
-      ]
-    },
-    {
-      "id": "switcher",
-      "title": "App switcher",
-      "summary": "Alt+Tab shows your open windows as large icons on one sheet of glass. Let go to switch; Q closes the chosen one.",
-      "images": [
-        "app-switcher.jpg"
-      ]
+      ],
+      "size": "full"
     }
   ]
 }
