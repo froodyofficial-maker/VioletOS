@@ -679,7 +679,9 @@ out.set('install/index.html', Buffer.from(install()));
 out.set('changelog/index.html', Buffer.from(changelogPage()));
 out.set('privacy/index.html', Buffer.from(privacy()));
 out.set('404.html', Buffer.from(notFound()));
-out.set('version.json', Buffer.from(JSON.stringify({ ...version, note: undefined }, null, 2)));
+// Installed copies of Violet ask for this file; the pages above are about content/version.json.
+const update = await json('update.json');
+out.set('version.json', Buffer.from(JSON.stringify({ ...update, note: undefined }, null, 2)));
 out.set('.nojekyll', Buffer.from(''));
 out.set('robots.txt', Buffer.from(`User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}sitemap.xml\n`));
 out.set('sitemap.xml', Buffer.from(`<?xml version="1.0" encoding="UTF-8"?>

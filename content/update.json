@@ -1,0 +1,15 @@
+{
+  "name": "VioletOS",
+  "version": "2.3.0",
+  "date": "2026-12-26",
+  "file": "Violet-Shell-Setup-2.3.0.exe",
+  "sizeBytes": 14383806,
+  "size": "13.7 MB",
+  "sha256": "455fd1c93adb58c449854b5635ebe436aa964183c68764b20f297785ab32aef4",
+  "signature": "8645ff89745e54bc7bf5dbdbefc42a16a37bf45d3a1fe1e1c210667d444fe030435cac1c33305119559ab112482222df00068dd0b16319fd411ff250da9b6d02",
+  "url": "https://raw.githubusercontent.com/froodyofficial-maker/VioletOS/main/download/Violet-Shell-Setup-2.3.0.exe",
+  "requires": "Windows 10 or Windows 11, 64-bit",
+  "signed": false,
+  "price": "free",
+  "note": "What installed copies of Violet update themselves to. The built site serves this as version.json. The pages and the download button read content/version.json instead, so both can name different versions. Violet takes a version only if the signature fits the file, byte by byte."
+}
